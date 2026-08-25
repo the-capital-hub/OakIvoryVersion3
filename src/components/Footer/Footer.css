@@ -16,11 +16,12 @@
 
 .footer-main {
   width: 100%;
-  max-width: 1400px;
+  
 
   margin: 0 auto;
+  padding: 40px 5% 30px;
 
-  padding: 64px 5.5% 58px;
+  
 
   display: grid;
 
@@ -81,7 +82,7 @@
   color:
     rgba(243, 240, 233, 0.42);
 
-  font-size: 9px;
+  font-size: 12px;
 
   line-height: 1.7;
 }
@@ -104,7 +105,7 @@
 
   text-decoration: none;
 
-  font-size: 7px;
+  font-size: 11px;
 
   font-weight: 500;
 
@@ -304,7 +305,7 @@
   color:
     rgba(243, 240, 233, 0.28);
 
-  font-size: 6px;
+  font-size: 11px;
 
   letter-spacing: 0.08em;
 

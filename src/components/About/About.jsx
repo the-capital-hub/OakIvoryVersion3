@@ -10,16 +10,7 @@ const About = () => {
       {/* =========================================
           TOP BAR
       ========================================= */}
-      <div className="about-top">
-        <div className="about-top-left">
-          <span>05</span>
-          <span>Our Philosophy</span>
-        </div>
-
-        <span className="about-top-right">
-          Care with intention
-        </span>
-      </div>
+      
 
 
       {/* =========================================

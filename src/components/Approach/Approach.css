@@ -8,7 +8,7 @@
   color: #111;
   overflow: hidden;
 
-  padding: 30px 5.5% 72px;
+  padding: 30px 5% 72px;
 }
 
 
@@ -33,7 +33,7 @@
 
   color: rgba(17, 17, 17, 0.48);
 
-  font-size: 7px;
+  font-size: 11px;
   letter-spacing: 0.13em;
   text-transform: uppercase;
 }
@@ -45,7 +45,7 @@
 .approach-top-right {
   color: rgba(17, 17, 17, 0.32);
 
-  font-size: 6px;
+  font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -76,7 +76,7 @@
 
   color: rgba(17, 17, 17, 0.38);
 
-  font-size: 7px;
+  font-size: 11px;
   letter-spacing: 0.15em;
   text-transform: uppercase;
 }
@@ -136,7 +136,7 @@
 
   color: rgba(17, 17, 17, 0.28);
 
-  font-size: 7px;
+  font-size: 11px;
 }
 
 .approach-short-copy p {
@@ -146,7 +146,7 @@
 
   color: rgba(17, 17, 17, 0.52);
 
-  font-size: 10px;
+  font-size: 12px;
 
   line-height: 1.7;
 }
@@ -234,7 +234,7 @@
 
   color: rgba(255, 255, 255, 0.7);
 
-  font-size: 6px;
+  font-size: 11px;
 
   letter-spacing: 0.13em;
 
@@ -265,7 +265,7 @@
 .approach-visual-bottom > span {
   color: rgba(255, 255, 255, 0.68);
 
-  font-size: 6px;
+  font-size: 11px;
 
   letter-spacing: 0.13em;
 
@@ -308,7 +308,7 @@
 
   margin-top: 30px;
 
-  margin-left: 7%;
+  /* margin-left: 7%; */
 }
 
 .approach-description-number {
@@ -316,7 +316,7 @@
 
   color: rgba(17, 17, 17, 0.28);
 
-  font-size: 7px;
+  font-size: 11px;
 }
 
 .approach-description p {
@@ -326,7 +326,7 @@
 
   color: rgba(17, 17, 17, 0.58);
 
-  font-size: 10px;
+  font-size: 12px;
 
   line-height: 1.7;
 }
@@ -349,7 +349,7 @@
 
   text-decoration: none;
 
-  font-size: 7px;
+  font-size: 11px;
 
   font-weight: 600;
 
@@ -427,7 +427,7 @@
 
   color: rgba(17, 17, 17, 0.27);
 
-  font-size: 6px;
+  font-size: 11px;
 }
 
 .approach-principle h3 {
@@ -454,7 +454,7 @@
 
   color: rgba(17, 17, 17, 0.42);
 
-  font-size: 8px;
+  font-size: 12px;
 
   line-height: 1.6;
 }

@@ -15,11 +15,12 @@
 .contact-container {
   width: 100%;
 
-  max-width: 1400px;
+  
 
   margin: 0 auto;
+  padding: 22px 5% 18px;
 
-  padding: 70px 5.5% 65px;
+  
 }
 
 
@@ -42,7 +43,7 @@
 
   color: rgba(17, 17, 17, 0.4);
 
-  font-size: 8px;
+  font-size: 11px;
 
   letter-spacing: 0.16em;
 
@@ -164,7 +165,7 @@
 
   color: rgba(17, 17, 17, 0.35);
 
-  font-size: 7px;
+  font-size: 11px;
 
   letter-spacing: 0.1em;
 
@@ -196,7 +197,7 @@
 
   color: rgba(17, 17, 17, 0.45);
 
-  font-size: 8px;
+  font-size: 12px;
 
   line-height: 1.55;
 }
@@ -230,7 +231,7 @@
 
   text-decoration: none;
 
-  font-size: 7px;
+  font-size: 11px;
 
   font-weight: 600;
 
@@ -364,7 +365,7 @@
 .contact-location-info span {
   color: rgba(255, 255, 255, 0.62);
 
-  font-size: 6px;
+  font-size: 11px;
 
   letter-spacing: 0.12em;
 
@@ -417,7 +418,7 @@
 
   text-decoration: none;
 
-  font-size: 6px;
+  font-size: 11px;
 
   letter-spacing: 0.08em;
 

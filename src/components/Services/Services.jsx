@@ -43,16 +43,7 @@ const Services = () => {
     <section className="services" id="services">
 
       {/* SECTION HEADER */}
-      <div className="services-top">
-        <div className="services-label">
-          <span>03</span>
-          <span>OUR TREATMENTS</span>
-        </div>
-
-        <span className="services-location">
-          DENTAL CARE · BENGALURU
-        </span>
-      </div>
+      
 
 
       {/* INTRO */}

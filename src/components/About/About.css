@@ -23,13 +23,13 @@
   align-items: center;
   justify-content: space-between;
 
-  padding: 22px 4% 18px;
+  padding: 22px 5% 18px;
 
   border-bottom: 1px solid rgba(17, 17, 17, 0.12);
 
   color: rgba(17, 17, 17, 0.42);
 
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.1em;
 
   text-transform: uppercase;
@@ -198,7 +198,7 @@
 
   color: rgba(255, 255, 255, 0.62);
 
-  font-size: 9px;
+  font-size: 11px;
 
   letter-spacing: 0.11em;
 
@@ -231,7 +231,7 @@
 .about-image-caption span {
   color: rgba(255, 255, 255, 0.58);
 
-  font-size: 9px;
+  font-size: 11px;
 
   letter-spacing: 0.14em;
 
@@ -302,7 +302,7 @@
 
   color: rgba(17, 17, 17, 0.42);
 
-  font-size: 9px;
+  font-size: 11px;
 
   letter-spacing: 0.12em;
 
@@ -366,7 +366,7 @@
 
   color: #111;
 
-  font-size: 10px;
+  font-size: 12px;
 
   font-weight: 600;
 
@@ -466,7 +466,7 @@
 .about-value-top span:first-child {
   color: rgba(17, 17, 17, 0.28);
 
-  font-size: 10px;
+  font-size: 12px;
 
   letter-spacing: 0.08em;
 }
@@ -543,7 +543,7 @@
 
   color: rgba(17, 17, 17, 0.35);
 
-  font-size: 9px;
+  font-size: 11px;
 
   letter-spacing: 0.09em;
 

@@ -5,7 +5,7 @@
 .services {
   width: 100%;
 
-  padding: 76px 5.5% 82px;
+  padding: 36px 5% 22px;
 
   background: #111111;
 
@@ -41,7 +41,7 @@
 
   color: rgba(255, 255, 255, 0.58);
 
-  font-size: 9px;
+  font-size: 11px;
 
   letter-spacing: 0.14em;
 
@@ -55,7 +55,7 @@
 .services-location {
   color: rgba(255, 255, 255, 0.34);
 
-  font-size: 8px;
+  font-size: 12px;
 
   letter-spacing: 0.13em;
 
@@ -88,7 +88,7 @@
 
   color: rgba(255, 255, 255, 0.4);
 
-  font-size: 9px;
+  font-size: 12px;
 
   letter-spacing: 0.16em;
 
@@ -131,7 +131,7 @@
 }
 
 .services-intro > p {
-  max-width: 290px;
+  max-width: 310px;
 
   margin: 0;
 
@@ -191,7 +191,7 @@
 
   color: rgba(255, 255, 255, 0.34);
 
-  font-size: 9px;
+  font-size: 11px;
 
   letter-spacing: 0.08em;
 }
@@ -253,7 +253,7 @@
 
   text-decoration: none;
 
-  font-size: 9px;
+  font-size: 11px;
 
   font-weight: 600;
 
@@ -345,7 +345,7 @@
 
   color: rgba(255, 255, 255, 0.72);
 
-  font-size: 8px;
+  font-size: 11px;
 
   letter-spacing: 0.1em;
 }
@@ -400,7 +400,7 @@
 .services-cta > span {
   color: rgba(255, 255, 255, 0.32);
 
-  font-size: 8px;
+  font-size: 11px;
 
   letter-spacing: 0.14em;
 
@@ -418,7 +418,7 @@
 
   text-decoration: none;
 
-  font-size: 9px;
+  font-size: 12px;
 
   font-weight: 600;
 
@@ -538,7 +538,7 @@
   }
 
   .services-intro > p {
-    max-width: 270px;
+    max-width: 290px;
 
     margin-top: 21px;
 

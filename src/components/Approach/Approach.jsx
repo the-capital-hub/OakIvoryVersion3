@@ -57,9 +57,7 @@ const Approach = () => {
           }}
         >
 
-          <span className="approach-eyebrow">
-            OUR APPROACH
-          </span>
+          
 
           <h2>
             Dentistry should
