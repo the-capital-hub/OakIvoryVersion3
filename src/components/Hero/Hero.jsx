@@ -2,10 +2,12 @@ import {
   ArrowUpRight,
   CalendarDays,
   ChevronDown,
+  Link,
 } from "lucide-react";
 import { motion } from "framer-motion";
 
 import "./Hero.css";
+
 
 const Hero = () => {
   return (
@@ -138,19 +140,20 @@ const Hero = () => {
 
 
           <div className="hero-actions">
+            
 
-            <a
-              href="#booking"
-              className="hero-primary"
-            >
-              <span>
-                Book a consultation
-              </span>
+       <a
+  href="/booking"
+  className="hero-primary"
+>
+  <span>
+    Book a consultation
+  </span>
 
-              <span className="hero-primary-icon">
-                <ArrowUpRight size={16} />
-              </span>
-            </a>
+  <span className="hero-primary-icon">
+    <ArrowUpRight size={16} />
+  </span>
+</a>
 
 
             <a

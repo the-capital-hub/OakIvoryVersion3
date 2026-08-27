@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 
 import "./Footer.css";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
@@ -31,18 +32,18 @@ const Footer = () => {
             and long-term care.
           </p>
 
-          <a
-            href="#booking"
-            className="footer-book"
-          >
-            <span>
-              Book a consultation
-            </span>
+          <Link
+  to="/booking"
+  className="footer-book"
+>
+  <span>
+    Book a consultation
+  </span>
 
-            <span className="footer-book-icon">
-              <ArrowUpRight size={13} />
-            </span>
-          </a>
+  <span className="footer-book-icon">
+    <ArrowUpRight size={13} />
+  </span>
+</Link>
 
         </div>
 
@@ -51,31 +52,31 @@ const Footer = () => {
 
         <div className="footer-column">
 
-          <span className="footer-column-title">
-            Explore
-          </span>
+  <span className="footer-column-title">
+    Explore
+  </span>
 
-          <a href="#home">
-            Home
-          </a>
+  <Link to="/">
+    Home
+  </Link>
 
-          <a href="#about-details">
-            About
-          </a>
+  <Link to="/about">
+    About
+  </Link>
 
-          <a href="#services">
-            Services
-          </a>
+  <Link to="/services">
+    Services
+  </Link>
 
-          <a href="#doctors">
-            Our doctors
-          </a>
+  <Link to="/doctors">
+    Our doctors
+  </Link>
 
-          <a href="#testimonials">
-            Patient stories
-          </a>
+  <Link to="/experience">
+    Experience
+  </Link>
 
-        </div>
+</div>
 
 
         {/* TREATMENTS */}

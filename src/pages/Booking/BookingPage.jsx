@@ -131,7 +131,7 @@ const BookingPage = () => {
             Let's make time
             <br />
 
-            <span>
+            <span style={{lineHeight:"1.1"}}>
               for your smile.
             </span>
           </motion.h1>

@@ -18,7 +18,7 @@ const treatments = [
     description:
       "Subtle smile improvements focused on natural results, balance and confidence.",
     image:
-      "https://images.unsplash.com/photo-1606265752439-1f18756aa2f1?auto=format&fit=crop&w=1400&q=90",
+      "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=90",
   },
   {
     number: "03",

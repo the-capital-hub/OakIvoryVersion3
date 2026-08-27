@@ -165,7 +165,7 @@ const Contact = () => {
 
             {/* CTA */}
             <a
-              href="#booking"
+              href="/booking"
               className="contact-book"
             >
               Book an appointment

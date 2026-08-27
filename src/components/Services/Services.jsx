@@ -121,7 +121,7 @@ const Services = () => {
               </p>
 
               <a
-                href="#booking"
+                href="/booking"
                 className="service-link"
               >
                 <span>Explore treatment</span>

@@ -111,10 +111,7 @@ const DoctorsPage = () => {
 
       <section className="doctors-page-intro">
 
-        <div className="doctors-page-intro-label">
-          <span>02</span>
-          <span>OUR DENTISTS</span>
-        </div>
+        
 
         <div className="doctors-page-intro-grid">
 

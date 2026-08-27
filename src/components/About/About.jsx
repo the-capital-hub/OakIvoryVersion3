@@ -146,7 +146,7 @@ const About = () => {
           </p>
 
           <a
-            href="#doctors"
+            href="/doctors"
             className="about-link"
           >
             Meet our doctors
@@ -245,24 +245,7 @@ const About = () => {
       {/* =========================================
           BOTTOM
       ========================================= */}
-      <div className="about-bottom">
-
-        <span>
-          2026 · Oak & Ivory
-        </span>
-
-        <div />
-
-        <span>
-          Trust · Expertise · Comfort
-        </span>
-
-        <a href="#doctors">
-          Discover the team
-          <ArrowUpRight size={12} />
-        </a>
-
-      </div>
+      
 
     </section>
   );

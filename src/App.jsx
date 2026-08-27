@@ -15,13 +15,16 @@ import ContactPage from "./pages/Contact/ContactPage";
 import DoctorsPage from "./pages/Doctors/DoctorsPage";
 import BookingPage from "./pages/Booking/BookingPage";
 import CosmeticPage from "./pages/Cosmetic/CosmeticPage";
+import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
 function App() {
   return (
     <BrowserRouter>
 
       <Navbar />
+      <ScrollToTop/>
 
       <Routes>
+        
 
         {/* HOME */}
         <Route
